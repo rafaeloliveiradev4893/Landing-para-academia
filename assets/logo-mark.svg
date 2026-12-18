@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="War Gym emblema">
+  <defs>
+    <radialGradient id="owlGlow" cx="50%" cy="42%" r="55%">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#050505"/>
+    </radialGradient>
+    <linearGradient id="wingShine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#d8d8d8"/>
+      <stop offset="100%" stop-color="#9a9a9a"/>
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f4f4f4"/>
+      <stop offset="100%" stop-color="#cfcfcf"/>
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="116" fill="#0a0a0a"/>
+  <circle cx="120" cy="120" r="108" fill="none" stroke="#C8FF00" stroke-width="10"/>
+  <circle cx="120" cy="120" r="92" fill="none" stroke="#111" stroke-width="8"/>
+  <circle cx="120" cy="120" r="82" fill="none" stroke="#7CFF2B" stroke-width="5"/>
+  <circle cx="120" cy="120" r="74" fill="url(#owlGlow)"/>
+
+  <!-- Left wing -->
+  <g fill="url(#wingShine)" stroke="#111" stroke-width="1.2">
+    <path d="M108 78 C 70 62, 38 78, 22 108 C 18 118, 28 122, 42 112 C 36 128, 42 148, 58 158 C 48 168, 52 182, 68 176 C 62 188, 74 196, 88 186 C 92 168, 100 148, 108 132 Z"/>
+    <path d="M100 92 C 78 84, 52 94, 38 112" fill="none" stroke="#ececec" stroke-width="2"/>
+    <path d="M102 108 C 78 104, 56 118, 50 136" fill="none" stroke="#ececec" stroke-width="1.6"/>
+    <path d="M104 124 C 84 126, 68 142, 64 156" fill="none" stroke="#bdbdbd" stroke-width="1.4"/>
+  </g>
+
+  <!-- Right wing -->
+  <g fill="url(#wingShine)" stroke="#111" stroke-width="1.2">
+    <path d="M132 78 C 170 62, 202 78, 218 108 C 222 118, 212 122, 198 112 C 204 128, 198 148, 182 158 C 192 168, 188 182, 172 176 C 178 188, 166 196, 152 186 C 148 168, 140 148, 132 132 Z"/>
+    <path d="M140 92 C 162 84, 188 94, 202 112" fill="none" stroke="#ececec" stroke-width="2"/>
+    <path d="M138 108 C 162 104, 184 118, 190 136" fill="none" stroke="#ececec" stroke-width="1.6"/>
+    <path d="M136 124 C 156 126, 172 142, 176 156" fill="none" stroke="#bdbdbd" stroke-width="1.4"/>
+  </g>
+
+  <!-- Body -->
+  <ellipse cx="120" cy="148" rx="28" ry="36" fill="#1c1c1c"/>
+  <path d="M104 132 C 110 150, 114 168, 120 184 C 126 168, 130 150, 136 132" fill="none" stroke="#C8FF00" stroke-width="1.4" opacity=".55"/>
+
+  <!-- Head / heart face -->
+  <path d="M120 86
+           C 96 70, 78 92, 88 118
+           C 94 132, 108 142, 120 150
+           C 132 142, 146 132, 152 118
+           C 162 92, 144 70, 120 86 Z" fill="url(#faceGrad)" stroke="#111" stroke-width="1.5"/>
+  <path d="M120 96 C 108 88, 98 98, 104 112 C 110 122, 120 128, 120 128 C 120 128, 130 122, 136 112 C 142 98, 132 88, 120 96 Z" fill="#0d0d0d"/>
+
+  <!-- Eyes -->
+  <ellipse cx="108" cy="112" rx="7.5" ry="8.5" fill="#111"/>
+  <ellipse cx="132" cy="112" rx="7.5" ry="8.5" fill="#111"/>
+  <circle cx="110" cy="110" r="2.2" fill="#C8FF00"/>
+  <circle cx="134" cy="110" r="2.2" fill="#C8FF00"/>
+  <circle cx="109" cy="109" r="0.8" fill="#fff"/>
+  <circle cx="133" cy="109" r="0.8" fill="#fff"/>
+
+  <!-- Beak -->
+  <path d="M120 118 L 114 128 L 120 134 L 126 128 Z" fill="#C8FF00"/>
+  <path d="M120 120 L 117 127 L 120 130 L 123 127 Z" fill="#0a0a0a"/>
+
+  <!-- Talons + barbell -->
+  <g>
+    <rect x="48" y="176" width="144" height="8" rx="4" fill="#eaeaea"/>
+    <rect x="42" y="168" width="18" height="24" rx="3" fill="#f5f5f5" stroke="#222" stroke-width="1"/>
+    <rect x="32" y="164" width="14" height="32" rx="3" fill="#cfcfcf" stroke="#222" stroke-width="1"/>
+    <rect x="180" y="168" width="18" height="24" rx="3" fill="#f5f5f5" stroke="#222" stroke-width="1"/>
+    <rect x="194" y="164" width="14" height="32" rx="3" fill="#cfcfcf" stroke="#222" stroke-width="1"/>
+    <path d="M100 168 L 108 180 L 114 168 Z" fill="#d0d0d0"/>
+    <path d="M140 168 L 132 180 L 126 168 Z" fill="#d0d0d0"/>
+  </g>
+</svg>
